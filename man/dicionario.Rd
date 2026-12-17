@@ -6,9 +6,6 @@
 \usage{
 dicionario(dados)
 }
-\arguments{
-\item{dados}{}
-}
 \description{
 Criação do dicionário de variáveis
 }

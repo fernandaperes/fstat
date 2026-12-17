@@ -6,9 +6,6 @@
 \usage{
 r2_zheng_gee(mod)
 }
-\arguments{
-\item{mod}{}
-}
 \description{
 Calcula o R2 marginal proposto por Zheng (2000) para GEE
 }
